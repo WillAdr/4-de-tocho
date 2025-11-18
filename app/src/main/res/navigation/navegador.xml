@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navegador"
+    app:startDestination="@id/fragprincipal">
+    <fragment
+        android:id="@+id/fragprincipal"
+        android:name="com.example.a4detocho.DobTripCuad.fragprincipal"
+        android:label="fragment_fragprincipal"
+        tools:layout="@layout/fragment_fragprincipal" >
+        <action
+            android:id="@+id/action_fragprincipal_to_fragdoble"
+            app:destination="@id/fragdoble" />
+        <action
+            android:id="@+id/action_fragprincipal_to_fragtriple"
+            app:destination="@id/fragtriple" />
+        <action
+            android:id="@+id/action_fragprincipal_to_fragcuadruple"
+            app:destination="@id/fragcuadruple" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragdoble"
+        android:name="com.example.a4detocho.DobTripCuad.fragdoble"
+        android:label="fragment_fragdoble"
+        tools:layout="@layout/fragment_fragdoble" >
+        <action
+            android:id="@+id/action_fragdoble_to_fragprincipal"
+            app:destination="@id/fragprincipal" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragtriple"
+        android:name="com.example.a4detocho.DobTripCuad.fragtriple"
+        android:label="fragment_fragtriple"
+        tools:layout="@layout/fragment_fragtriple" >
+        <action
+            android:id="@+id/action_fragtriple_to_fragprincipal"
+            app:destination="@id/fragprincipal" />
+    </fragment>
+    <fragment
+        android:id="@+id/fragcuadruple"
+        android:name="com.example.a4detocho.DobTripCuad.fragcuadruple"
+        android:label="fragment_fragcuadruple"
+        tools:layout="@layout/fragment_fragcuadruple" >
+        <action
+            android:id="@+id/action_fragcuadruple_to_fragprincipal"
+            app:destination="@id/fragprincipal" />
+    </fragment>
+</navigation>
